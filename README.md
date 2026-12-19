@@ -1,5 +1,7 @@
 # Kakuro Blitz — exact solver
 
+![Kakuro Blitz](docs/intro.png)
+
 A fast exact Kakuro solver in one Python file (standard library only),
 built following the make.fun bounty
 [Kakuro Blitz: Fastest Python Solver](https://make.fun/bounty/u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886)
